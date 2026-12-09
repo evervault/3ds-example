@@ -17,9 +17,6 @@ importers:
 
   .:
     dependencies:
-      '@evervault/browser':
-        specifier: ^2.9.0
-        version: 2.9.0
       sweetalert2:
         specifier: ^11.26.3
         version: 11.26.3
@@ -214,11 +211,6 @@ packages:
     engines: {node: '>=18'}
     cpu: [x64]
     os: [win32]
-
-  '@evervault/browser@2.9.0':
-    resolution: {integrity: sha512-b+JqjHteV+7wggirunlOee8txRSMgsFmkBmEUSgHeMlL2Nf70OqqqXFJX/SuJOg/4nciO04t1+IMuTClBCg4nw==}
-    engines: {node: ~18, pnpm: ~8}
-    deprecated: this package has been deprecated from NPM, please refer to our docs for how to use the browser sdk https://docs.evervault.com/sdks/javascript
 
   '@isaacs/fs-minipass@4.0.1':
     resolution: {integrity: sha512-wgm9Ehl2jpeqP3zw/7mo3kRHFp5MEDhqAdwy1fTGkHAwnkGOVsgpvQhL8B5n1qlb01jV3n/bI0ZfZp5lWA1k4w==}
@@ -484,10 +476,6 @@ packages:
 
   estree-walker@2.0.2:
     resolution: {integrity: sha512-Rfkk/Mp/DL7JVje3u18FxFujQlTNR2q6QfMSMB7AvCBx91NGj/ba3kCfza0f6dVDbw7YlRf/nDrn7pQrCCyQ/w==}
-
-  events@3.3.0:
-    resolution: {integrity: sha512-mQw+2fkQbALzQ7V0MY0IqdnXNOeTtP4r0lN9z7AAawCXgqea7bDii20AYrIBrFd/Hx0M2Ocz6S111CaFkUcb0Q==}
-    engines: {node: '>=0.8.x'}
 
   fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
@@ -867,10 +855,6 @@ snapshots:
   '@esbuild/win32-x64@0.25.12':
     optional: true
 
-  '@evervault/browser@2.9.0':
-    dependencies:
-      events: 3.3.0
-
   '@isaacs/fs-minipass@4.0.1':
     dependencies:
       minipass: 7.1.3
@@ -1105,8 +1089,6 @@ snapshots:
       '@esbuild/win32-x64': 0.25.12
 
   estree-walker@2.0.2: {}
-
-  events@3.3.0: {}
 
   fast-deep-equal@3.1.3:
     optional: true
