@@ -3,10 +3,11 @@
   "private": true,
   "version": "0.0.12",
   "scripts": {
-    "dev": "vite --port 4000"
+    "dev": "vite --port 4000",
+    "typecheck": "tsc --noEmit -p . && tsc --noEmit -p api",
+    "build": "vite build"
   },
   "dependencies": {
-    "@evervault/browser": "^2.9.0",
     "sweetalert2": "^11.26.3",
     "vite-plugin-vercel": "^9.0.7"
   },
@@ -25,5 +26,6 @@
       "brace-expansion@>=1.0.0 <1.1.13": "^1.1.13",
       "js-yaml@>=4.0.0 <4.3.2": "^4.3.2"
     }
-  }
+  },
+  "packageManager": "pnpm@10.34.9"
 }
