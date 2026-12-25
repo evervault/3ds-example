@@ -7,7 +7,7 @@ settings:
 overrides:
   path-to-regexp: ^6.3.0
   esbuild: ^0.25.0
-  tar@>=7.0.0 <8.0.0: ^8.0.0
+  tar@>=7.0.0 <8.0.0: 8.1.9
   nanoid@>=3.0.0 <3.3.18: ^3.3.18
   ajv@>=6.0.0 <6.14.0: ^6.14.0
   brace-expansion@>=1.0.0 <1.1.13: ^1.1.13
@@ -650,8 +650,8 @@ packages:
   sweetalert2@11.26.3:
     resolution: {integrity: sha512-VU0hGw/WfI9h7Mh+SCsDlWgtxDwWZ6ccqS7QcO8zEeWnwplN1GptcLstq76OluUBSLUza6ldvKd3558OhjpJ9A==}
 
-  tar@8.2.1:
-    resolution: {integrity: sha512-UEFA/1FvBZJDftJjqng+aNGmjCOno9kKg2dpKeXDFwn08CwPCfkPOsVj1ChABiMDs/BMPvRMo11KAsKAxh+C5A==}
+  tar@8.1.9:
+    resolution: {integrity: sha512-Plyss5boVYRxjz6MJKWsEvXdCsIHqIheY/E/ZqbNIbsPhh0IBIvfumnSHzjeZT3tNV3k5+37+YR5sGoFi9ZIBg==}
     engines: {node: '>=22'}
 
   tinyglobby@0.2.17:
@@ -853,7 +853,7 @@ snapshots:
       node-fetch: 2.7.0
       nopt: 8.1.0
       semver: 7.7.3
-      tar: 8.2.1
+      tar: 8.1.9
     transitivePeerDependencies:
       - encoding
       - supports-color
@@ -1244,7 +1244,7 @@ snapshots:
 
   sweetalert2@11.26.3: {}
 
-  tar@8.2.1: {}
+  tar@8.1.9: {}
 
   tinyglobby@0.2.17:
     dependencies:
